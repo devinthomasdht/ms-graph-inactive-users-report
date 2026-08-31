@@ -18,15 +18,7 @@ A Python script that:
 
 ## Architecture
 
-```
-Python script
-    -> authenticates to Entra ID (client credentials flow)
-    -> receives access token
-    -> calls MS Graph /users endpoint
-    -> filters for inactive accounts
-    -> calls MS Graph /users/{id}/manager for each flagged account
-    -> exports results to CSV
-```
+![Architecture](screenshots/00_architecture_diagram.png)
 
 ## Tools and Platforms
 
